@@ -156,10 +156,14 @@
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=sam-nexus&layout=compact&theme=tokyonight&title_color=0891b2&icon_color=0891b2&hide_border=true&bg_color=00000000&langs_count=8" alt="Top languages" />
 </p>
 
-<h2 align="center">📈 Contribution Graph</h2>
+<h2 align="center">🐍 Contribution Snake</h2>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=sam-nexus&bg_color=00000000&color=0891b2&line=0891b2&point=c9d1d9&area=true&hide_border=true" alt="Contribution graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sam-nexus/sam-nexus/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sam-nexus/sam-nexus/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/sam-nexus/sam-nexus/output/github-snake.svg" />
+  </picture>
 </p>
 
 <!-- ===================== FOOTER ===================== -->
